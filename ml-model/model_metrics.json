@@ -1,0 +1,63 @@
+{
+  "selected_model": "RandomForestClassifier",
+  "test_accuracy": 0.9048,
+  "dataset_rows": 840,
+  "train_rows": 672,
+  "test_rows": 168,
+  "classification_report": {
+    "AI Engineer": {
+      "precision": 0.8077,
+      "recall": 0.875,
+      "f1-score": 0.84,
+      "support": 24.0
+    },
+    "Backend Developer": {
+      "precision": 1.0,
+      "recall": 0.9167,
+      "f1-score": 0.9565,
+      "support": 24.0
+    },
+    "Data Analyst": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "Data Scientist": {
+      "precision": 0.8696,
+      "recall": 0.8333,
+      "f1-score": 0.8511,
+      "support": 24.0
+    },
+    "ML Engineer": {
+      "precision": 0.7917,
+      "recall": 0.7917,
+      "f1-score": 0.7917,
+      "support": 24.0
+    },
+    "UI/UX Designer": {
+      "precision": 0.9583,
+      "recall": 0.9583,
+      "f1-score": 0.9583,
+      "support": 24.0
+    },
+    "Web Developer": {
+      "precision": 0.92,
+      "recall": 0.9583,
+      "f1-score": 0.9388,
+      "support": 24.0
+    },
+    "macro avg": {
+      "precision": 0.9068,
+      "recall": 0.9048,
+      "f1-score": 0.9052,
+      "support": 168.0
+    },
+    "weighted avg": {
+      "precision": 0.9068,
+      "recall": 0.9048,
+      "f1-score": 0.9052,
+      "support": 168.0
+    }
+  }
+}

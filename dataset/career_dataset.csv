@@ -1,0 +1,841 @@
+Academic_Percentage,Math_Score,Programming_Skill,Communication_Skill,Logical_Thinking,Problem_Solving,Creativity,Leadership,AI_Interest,Data_Interest,Web_Interest,Preferred_Subject,Career
+92,87,4,3,4,5,4,4,5,4,2,Mathematics,AI Engineer
+93,81,4,3,4,5,3,4,4,3,4,Computer Science,Backend Developer
+72,90,5,3,5,4,2,3,4,4,3,Mathematics,Backend Developer
+83,89,5,5,4,4,4,3,3,5,3,Mathematics,Data Scientist
+88,75,1,4,3,3,4,4,1,2,5,Design,UI/UX Designer
+98,99,5,3,4,5,4,2,5,5,2,Mathematics,AI Engineer
+83,91,5,3,4,4,4,3,5,5,2,Statistics,ML Engineer
+97,97,4,3,5,4,4,2,4,5,1,Statistics,Data Scientist
+80,82,5,3,5,4,4,2,4,5,2,Computer Science,ML Engineer
+94,80,5,4,5,4,4,2,3,2,2,Mathematics,Backend Developer
+89,61,5,4,3,5,5,4,3,2,4,English,Web Developer
+84,86,4,3,5,4,5,4,5,4,4,Computer Science,AI Engineer
+77,82,3,4,4,3,2,4,4,5,3,Statistics,Data Analyst
+86,71,1,3,4,4,5,4,2,2,4,English,UI/UX Designer
+87,77,4,4,5,4,4,3,2,2,4,Computer Science,Backend Developer
+78,72,5,4,4,4,2,3,4,3,2,Mathematics,Backend Developer
+77,92,5,3,5,4,4,4,2,4,4,Computer Science,Backend Developer
+75,69,5,3,3,4,4,4,2,3,4,Computer Science,Web Developer
+71,80,4,4,5,3,3,2,1,4,4,English,Web Developer
+85,92,5,5,4,5,3,3,4,4,3,Statistics,ML Engineer
+73,76,5,3,5,4,3,2,4,3,2,Mathematics,Backend Developer
+85,100,4,5,5,4,4,4,3,5,1,Statistics,Data Scientist
+83,79,4,3,4,4,3,2,4,2,4,Mathematics,Backend Developer
+66,52,3,5,4,5,4,2,2,2,3,English,UI/UX Designer
+93,86,5,3,5,4,4,3,5,5,4,Mathematics,AI Engineer
+91,90,4,5,4,4,4,3,5,5,1,Mathematics,Data Scientist
+87,92,5,3,4,4,2,4,4,4,2,Mathematics,Backend Developer
+89,89,5,3,4,4,4,4,5,4,2,Statistics,ML Engineer
+92,82,5,3,4,4,4,4,4,5,2,Mathematics,Data Scientist
+91,87,4,5,5,4,3,4,4,4,2,Computer Science,ML Engineer
+88,89,4,3,4,4,3,2,3,5,2,Mathematics,Data Scientist
+93,90,5,3,4,5,3,3,4,5,1,Statistics,Data Scientist
+75,72,5,3,4,5,4,3,2,2,2,Computer Science,Backend Developer
+83,92,5,4,4,5,3,4,4,4,2,Computer Science,ML Engineer
+90,90,4,4,5,5,4,3,5,4,3,Statistics,ML Engineer
+68,75,3,4,4,5,5,3,2,3,4,Computer Science,Web Developer
+85,88,4,3,4,4,4,2,4,5,2,Mathematics,Data Scientist
+60,56,1,4,3,3,5,4,1,2,5,Design,UI/UX Designer
+80,59,3,4,3,3,5,2,3,1,3,English,UI/UX Designer
+88,92,4,3,4,4,4,2,4,2,3,Computer Science,Backend Developer
+85,63,3,4,3,5,4,4,2,4,5,Computer Science,Web Developer
+77,75,3,3,5,3,2,2,4,5,3,Business Studies,Data Analyst
+79,64,3,5,5,3,3,3,2,3,4,English,Web Developer
+94,92,4,4,4,4,4,3,3,5,1,Mathematics,Data Scientist
+71,64,3,3,3,4,4,3,2,4,4,English,Web Developer
+91,98,4,4,4,5,3,3,5,4,2,Computer Science,ML Engineer
+80,87,5,4,4,4,4,3,3,5,2,Statistics,Data Scientist
+61,76,3,5,4,3,4,2,1,2,4,Design,UI/UX Designer
+88,93,3,4,5,3,2,3,4,4,1,Statistics,Data Analyst
+86,99,4,3,5,5,3,3,5,5,4,Computer Science,AI Engineer
+81,83,4,3,4,5,3,2,4,3,3,Mathematics,Backend Developer
+77,75,4,4,5,5,3,3,4,4,1,Statistics,Data Analyst
+84,83,4,4,5,4,2,4,4,4,3,Mathematics,Backend Developer
+75,53,2,5,4,5,5,2,1,1,5,Design,UI/UX Designer
+81,97,5,5,4,4,3,2,5,5,2,Statistics,Data Scientist
+76,62,3,5,4,4,5,2,2,3,4,English,UI/UX Designer
+81,86,4,3,5,5,4,4,4,4,3,Statistics,ML Engineer
+75,62,2,4,4,4,5,3,3,3,3,English,UI/UX Designer
+84,84,4,5,4,4,3,3,3,3,4,English,Web Developer
+83,92,3,5,5,4,2,4,3,5,2,Business Studies,Data Analyst
+82,68,1,5,3,4,4,3,2,3,4,English,UI/UX Designer
+68,62,2,4,4,4,5,4,3,2,3,English,UI/UX Designer
+75,65,2,5,4,4,5,4,2,2,3,English,UI/UX Designer
+85,95,5,3,4,4,5,2,5,5,2,Computer Science,AI Engineer
+87,95,5,4,4,5,3,4,5,5,1,Statistics,Data Scientist
+67,65,3,4,4,3,5,2,1,2,3,Design,UI/UX Designer
+84,75,4,5,5,4,4,4,4,4,3,Statistics,Data Analyst
+93,86,4,4,5,5,4,4,5,5,2,Mathematics,Data Scientist
+62,70,3,5,4,4,5,4,2,1,4,Design,UI/UX Designer
+82,85,4,4,4,5,3,2,4,2,4,Mathematics,Backend Developer
+90,97,5,4,4,4,5,3,5,4,2,Computer Science,AI Engineer
+78,74,4,3,5,4,3,4,2,5,1,Statistics,Data Analyst
+79,91,4,4,4,3,4,2,3,4,1,Business Studies,Data Analyst
+90,84,5,4,3,4,3,3,2,4,5,English,Web Developer
+87,99,4,4,5,5,3,3,4,5,2,Statistics,Data Scientist
+74,70,1,3,4,3,4,2,3,1,3,Design,UI/UX Designer
+63,72,3,5,3,4,4,4,2,3,5,English,UI/UX Designer
+92,96,5,5,4,4,4,4,5,4,4,Mathematics,AI Engineer
+91,99,4,4,4,4,3,2,4,5,1,Statistics,Data Scientist
+97,87,4,4,5,4,5,4,5,4,2,Mathematics,AI Engineer
+72,63,3,3,3,3,4,3,2,4,5,English,Web Developer
+63,62,1,5,4,4,4,3,1,2,5,English,UI/UX Designer
+87,86,4,5,4,5,3,4,5,4,4,Computer Science,AI Engineer
+82,71,5,3,4,5,4,3,3,2,5,Computer Science,Web Developer
+94,75,5,3,4,4,2,3,4,2,2,Computer Science,Backend Developer
+63,69,2,3,3,4,5,3,2,3,5,Design,UI/UX Designer
+85,89,4,4,5,5,3,4,4,2,3,Computer Science,Backend Developer
+93,83,4,3,4,5,4,4,4,5,2,Statistics,Data Scientist
+67,78,1,5,3,5,4,2,2,3,3,English,UI/UX Designer
+76,80,3,3,4,3,4,4,3,4,3,Statistics,Data Analyst
+75,78,4,5,5,4,4,3,4,5,3,Business Studies,Data Analyst
+95,92,5,3,4,4,4,4,3,5,2,Mathematics,Data Scientist
+75,75,3,5,4,4,2,3,4,4,2,Business Studies,Data Analyst
+89,88,3,5,4,5,4,3,4,5,3,Business Studies,Data Analyst
+73,76,5,4,4,4,5,3,1,4,4,Computer Science,Web Developer
+87,70,5,4,5,5,4,4,3,4,2,Mathematics,Backend Developer
+97,87,4,4,5,5,3,4,5,4,3,Computer Science,AI Engineer
+91,96,4,3,4,4,4,3,5,5,3,Mathematics,Data Scientist
+98,93,4,3,5,4,3,2,5,4,2,Mathematics,AI Engineer
+78,75,5,5,5,5,5,3,1,3,5,English,Web Developer
+90,84,4,4,5,5,4,2,5,4,4,Mathematics,AI Engineer
+76,74,3,3,3,5,5,3,2,3,5,Computer Science,Web Developer
+83,91,4,4,4,5,5,4,5,5,4,Mathematics,AI Engineer
+87,98,5,5,4,4,3,4,5,4,3,Computer Science,AI Engineer
+94,77,5,3,5,5,4,4,3,2,2,Mathematics,Backend Developer
+82,65,2,4,4,5,4,2,1,1,4,Design,UI/UX Designer
+88,84,5,3,5,5,4,2,4,5,2,Mathematics,Data Scientist
+89,96,5,4,4,4,3,2,5,5,3,Computer Science,ML Engineer
+72,82,3,3,4,4,5,3,2,2,5,Computer Science,Web Developer
+76,69,4,3,4,5,3,2,4,4,3,Mathematics,Backend Developer
+94,86,5,5,5,5,5,4,5,4,4,Computer Science,AI Engineer
+75,81,4,4,4,5,2,2,3,4,3,Statistics,Data Analyst
+97,82,4,5,4,5,4,2,5,4,3,Computer Science,ML Engineer
+91,88,5,5,4,4,3,2,5,5,1,Statistics,Data Scientist
+96,83,4,3,4,5,4,4,5,4,2,Statistics,ML Engineer
+90,83,5,4,5,4,4,4,3,5,3,Statistics,Data Scientist
+83,62,2,5,3,5,4,4,3,3,5,Design,UI/UX Designer
+97,100,5,4,4,4,3,3,5,5,3,Statistics,ML Engineer
+84,84,5,3,4,5,3,2,5,5,3,Computer Science,ML Engineer
+73,78,4,5,4,4,5,3,3,3,4,Computer Science,Web Developer
+84,77,3,3,5,5,2,2,3,4,1,Business Studies,Data Analyst
+80,61,5,3,5,4,3,4,2,2,4,English,Web Developer
+79,72,2,5,4,5,5,3,2,1,3,English,UI/UX Designer
+84,93,4,5,4,3,4,3,3,4,1,Business Studies,Data Analyst
+92,86,5,3,4,4,4,4,4,5,3,Mathematics,Data Scientist
+66,56,3,3,3,4,4,4,2,3,5,English,UI/UX Designer
+94,99,4,4,4,4,4,2,5,5,3,Computer Science,ML Engineer
+76,70,2,4,3,3,5,3,3,2,4,English,UI/UX Designer
+81,64,1,5,4,4,4,3,2,2,5,Design,UI/UX Designer
+97,92,5,5,5,4,4,2,4,5,1,Statistics,Data Scientist
+67,85,4,5,4,3,3,4,2,4,4,English,Web Developer
+95,97,4,4,5,5,3,2,4,4,2,Statistics,ML Engineer
+77,84,4,4,4,4,4,2,3,3,3,Computer Science,Backend Developer
+87,89,3,3,4,3,2,3,2,5,2,Statistics,Data Analyst
+90,85,5,5,5,4,4,3,4,4,3,Computer Science,ML Engineer
+80,75,1,5,4,5,5,2,1,3,4,English,UI/UX Designer
+89,68,4,3,5,5,4,4,2,3,4,Computer Science,Backend Developer
+92,79,3,3,4,5,3,4,3,4,3,Business Studies,Data Analyst
+74,81,5,3,5,5,3,2,4,3,4,Computer Science,Backend Developer
+87,89,4,3,5,4,4,4,5,4,3,Mathematics,AI Engineer
+83,80,5,3,5,5,3,3,3,4,2,Computer Science,Backend Developer
+80,64,4,5,4,5,3,4,2,4,5,English,Web Developer
+82,88,5,3,4,5,3,2,4,5,1,Mathematics,Data Scientist
+89,84,5,4,3,3,4,3,2,3,5,Computer Science,Web Developer
+92,89,4,4,4,4,2,2,4,3,3,Computer Science,Backend Developer
+65,56,3,3,3,4,4,4,3,3,5,Design,UI/UX Designer
+89,78,4,4,5,5,3,2,2,4,1,Statistics,Data Analyst
+86,99,4,4,5,4,5,4,5,5,3,Mathematics,AI Engineer
+80,74,5,3,4,4,3,2,2,3,3,Mathematics,Backend Developer
+87,63,2,3,3,3,5,3,3,1,4,Design,UI/UX Designer
+91,78,3,5,5,4,2,2,4,5,2,Statistics,Data Analyst
+68,71,3,3,4,3,3,4,3,3,4,Computer Science,Web Developer
+77,79,4,5,4,5,2,3,3,4,2,Business Studies,Data Analyst
+83,81,4,5,5,5,4,2,2,4,5,English,Web Developer
+85,58,1,3,3,3,5,2,3,1,4,Design,UI/UX Designer
+90,95,4,5,4,4,3,3,5,5,2,Computer Science,ML Engineer
+85,85,4,5,4,4,3,4,5,5,3,Statistics,ML Engineer
+91,100,4,5,4,5,4,2,4,5,1,Statistics,Data Scientist
+91,81,5,3,5,5,4,4,2,2,4,Computer Science,Backend Developer
+86,96,5,5,4,5,4,2,5,4,3,Computer Science,ML Engineer
+64,72,2,3,3,3,4,2,3,3,5,English,UI/UX Designer
+72,80,4,5,4,4,3,4,3,4,3,Business Studies,Data Analyst
+89,98,4,4,4,4,3,3,5,5,4,Mathematics,AI Engineer
+94,98,5,5,4,4,3,3,4,5,1,Mathematics,Data Scientist
+77,84,3,5,4,4,3,3,3,5,3,Business Studies,Data Analyst
+86,71,2,4,3,5,5,2,1,3,5,Design,UI/UX Designer
+85,97,4,3,5,5,4,3,4,5,1,Statistics,Data Scientist
+80,84,5,5,4,5,4,2,5,5,3,Computer Science,ML Engineer
+90,90,4,5,4,4,3,4,5,5,4,Mathematics,AI Engineer
+87,89,5,5,4,5,3,4,5,5,2,Statistics,ML Engineer
+77,94,4,4,5,3,2,2,3,4,2,Business Studies,Data Analyst
+67,73,2,3,3,3,4,3,2,2,3,Design,UI/UX Designer
+85,69,5,3,5,3,4,2,2,2,4,English,Web Developer
+84,85,4,4,3,3,3,2,3,4,5,Computer Science,Web Developer
+72,56,3,3,3,5,5,4,2,1,4,English,UI/UX Designer
+94,90,4,4,4,4,3,2,5,5,3,Mathematics,Data Scientist
+67,64,3,3,3,3,3,4,1,2,4,English,Web Developer
+83,94,5,5,5,5,3,3,4,5,2,Mathematics,Data Scientist
+83,89,5,5,5,5,3,4,5,5,2,Mathematics,AI Engineer
+87,89,4,5,5,4,4,4,3,5,2,Statistics,Data Scientist
+86,82,4,3,5,4,4,4,4,5,3,Statistics,Data Scientist
+67,56,1,5,3,3,5,4,1,1,4,English,UI/UX Designer
+79,76,5,5,3,3,3,3,2,4,4,Computer Science,Web Developer
+84,84,4,5,4,5,3,3,4,5,2,Statistics,Data Scientist
+75,73,5,3,4,5,2,2,4,4,2,Mathematics,Backend Developer
+68,83,3,3,4,5,3,2,2,4,5,Computer Science,Web Developer
+88,87,4,3,5,3,3,3,3,4,2,Statistics,Data Analyst
+84,86,5,5,5,5,3,2,3,5,3,Mathematics,Data Scientist
+71,72,3,4,4,5,4,3,1,1,5,English,UI/UX Designer
+84,100,5,5,5,5,4,2,4,5,3,Statistics,ML Engineer
+87,95,5,4,4,5,4,3,4,5,2,Mathematics,Data Scientist
+82,88,3,3,5,5,4,2,3,4,2,Business Studies,Data Analyst
+83,89,3,3,5,4,3,3,3,4,2,Statistics,Data Analyst
+88,50,2,5,3,3,4,3,3,2,4,Design,UI/UX Designer
+87,70,3,3,3,4,4,2,3,2,5,English,UI/UX Designer
+84,96,5,4,5,4,3,4,4,5,3,Computer Science,ML Engineer
+82,86,4,3,4,4,4,2,5,5,4,Mathematics,AI Engineer
+81,84,5,5,4,5,4,4,3,5,2,Mathematics,Data Scientist
+94,85,4,3,5,5,3,4,4,4,2,Computer Science,ML Engineer
+81,99,5,3,5,5,3,2,3,5,1,Mathematics,Data Scientist
+82,87,5,3,5,4,3,4,5,5,4,Mathematics,AI Engineer
+83,83,4,5,4,4,4,4,5,4,2,Statistics,ML Engineer
+93,97,5,4,4,4,4,3,5,5,4,Mathematics,AI Engineer
+76,75,4,4,4,5,3,2,2,5,2,Statistics,Data Analyst
+79,78,5,3,4,4,3,2,2,3,4,Computer Science,Backend Developer
+90,83,5,5,5,5,5,4,3,2,5,English,Web Developer
+88,85,4,5,4,4,2,4,4,5,2,Statistics,Data Analyst
+83,76,3,3,5,3,4,4,3,4,1,Business Studies,Data Analyst
+97,94,4,5,5,4,4,3,4,5,3,Statistics,Data Scientist
+85,66,4,4,4,5,3,3,3,4,4,English,Web Developer
+84,84,5,5,5,5,3,4,4,5,3,Computer Science,ML Engineer
+95,98,4,5,4,4,4,4,5,4,2,Computer Science,AI Engineer
+73,70,5,4,4,5,4,3,3,3,2,Computer Science,Backend Developer
+86,91,4,3,5,4,3,4,5,5,4,Computer Science,AI Engineer
+82,65,4,3,3,4,3,2,2,3,4,Computer Science,Web Developer
+90,87,5,5,5,5,4,4,5,5,2,Statistics,ML Engineer
+96,89,4,5,5,5,3,4,3,5,2,Mathematics,Data Scientist
+76,74,5,4,5,4,4,3,2,2,3,Mathematics,Backend Developer
+93,88,4,4,5,5,3,2,5,5,4,Mathematics,AI Engineer
+77,89,5,3,4,4,4,3,4,3,3,Computer Science,Backend Developer
+68,57,3,5,3,3,4,2,3,3,4,English,UI/UX Designer
+88,77,2,4,3,5,4,2,2,1,4,Design,UI/UX Designer
+90,69,4,3,5,4,2,3,2,2,2,Computer Science,Backend Developer
+84,66,4,5,5,3,4,2,2,2,4,English,Web Developer
+79,86,3,4,5,5,4,2,2,4,3,Business Studies,Data Analyst
+92,89,5,3,4,4,2,4,2,3,4,Computer Science,Backend Developer
+89,98,5,5,4,4,4,4,5,5,2,Statistics,Data Scientist
+72,86,4,5,4,4,2,3,4,5,3,Business Studies,Data Analyst
+89,84,4,4,5,5,3,3,5,5,4,Mathematics,AI Engineer
+84,54,2,3,4,4,4,3,3,3,3,Design,UI/UX Designer
+89,90,4,3,4,4,4,4,5,5,3,Computer Science,AI Engineer
+87,73,3,3,5,4,5,2,2,3,5,English,Web Developer
+79,68,2,4,3,5,4,2,1,3,3,English,UI/UX Designer
+90,72,4,5,5,3,3,4,3,3,5,English,Web Developer
+84,50,3,5,3,3,4,4,1,2,5,English,UI/UX Designer
+81,78,5,5,5,4,3,4,1,4,4,English,Web Developer
+88,72,1,3,3,3,4,2,3,2,5,English,UI/UX Designer
+96,94,4,5,4,5,3,3,5,5,4,Mathematics,AI Engineer
+74,75,4,5,4,5,5,2,2,4,4,English,Web Developer
+92,93,4,4,4,4,4,4,5,4,3,Statistics,ML Engineer
+86,92,4,3,5,4,3,4,2,4,2,Computer Science,Backend Developer
+86,83,4,4,5,5,5,3,3,4,4,Computer Science,Web Developer
+71,62,5,5,4,5,4,4,1,2,4,English,Web Developer
+84,91,5,4,4,5,5,4,5,4,4,Mathematics,AI Engineer
+89,87,5,3,5,5,3,3,4,4,3,Statistics,ML Engineer
+89,97,5,5,4,5,4,4,5,4,3,Computer Science,AI Engineer
+86,86,4,3,5,4,3,3,4,4,4,Mathematics,Backend Developer
+86,85,5,4,5,4,2,4,3,3,4,Mathematics,Backend Developer
+88,98,5,4,5,5,4,3,5,5,2,Computer Science,AI Engineer
+82,87,5,4,5,5,4,2,5,5,2,Statistics,ML Engineer
+82,66,4,4,3,4,5,3,1,4,4,Computer Science,Web Developer
+93,97,5,5,5,5,3,2,4,4,3,Computer Science,ML Engineer
+94,97,5,5,4,4,4,4,5,4,3,Computer Science,ML Engineer
+90,61,5,3,5,5,4,2,2,3,4,Computer Science,Web Developer
+91,94,3,3,4,3,2,4,3,4,1,Statistics,Data Analyst
+88,85,4,5,5,4,3,4,5,4,2,Computer Science,AI Engineer
+96,89,5,4,4,4,4,3,5,5,1,Mathematics,Data Scientist
+73,63,3,4,4,4,4,4,1,1,3,English,UI/UX Designer
+92,92,3,5,4,3,2,3,3,5,3,Statistics,Data Analyst
+86,90,4,4,5,5,5,3,5,4,2,Mathematics,AI Engineer
+93,86,4,3,4,4,3,4,5,5,2,Statistics,ML Engineer
+67,56,3,3,3,5,4,4,2,3,4,Design,UI/UX Designer
+91,95,5,5,4,4,4,3,4,4,2,Statistics,ML Engineer
+92,78,4,4,4,5,4,3,2,5,3,Statistics,Data Analyst
+81,84,4,5,4,5,3,3,5,4,2,Computer Science,ML Engineer
+93,78,5,3,5,5,4,2,4,3,2,Computer Science,Backend Developer
+74,81,5,5,5,3,5,3,3,4,4,Computer Science,Web Developer
+87,73,4,4,4,4,2,2,3,4,2,Computer Science,Backend Developer
+84,91,5,5,4,5,3,4,5,4,3,Computer Science,AI Engineer
+83,74,4,3,5,5,4,2,4,4,2,Business Studies,Data Analyst
+90,84,4,4,4,4,2,4,3,4,4,Computer Science,Backend Developer
+83,69,4,3,5,4,3,4,2,2,3,Mathematics,Backend Developer
+61,76,2,5,3,5,4,3,3,2,5,Design,UI/UX Designer
+85,83,5,4,4,5,3,2,5,4,3,Statistics,ML Engineer
+96,93,4,5,4,4,4,4,5,5,1,Statistics,Data Scientist
+81,74,3,3,4,3,5,4,2,1,4,Design,UI/UX Designer
+73,67,5,4,3,4,5,4,3,3,4,Computer Science,Web Developer
+88,98,5,3,5,4,5,3,5,4,3,Mathematics,AI Engineer
+85,75,4,3,4,5,4,2,4,3,3,Mathematics,Backend Developer
+85,87,5,4,5,4,4,4,3,4,4,Mathematics,Backend Developer
+89,96,5,4,5,4,3,3,3,5,3,Mathematics,Data Scientist
+92,93,5,4,4,4,4,4,3,5,3,Mathematics,Data Scientist
+94,88,4,3,5,5,4,2,3,3,3,Computer Science,Backend Developer
+92,86,4,3,4,4,5,2,5,5,4,Mathematics,AI Engineer
+84,95,4,4,5,4,3,4,4,5,3,Statistics,ML Engineer
+87,89,4,4,5,4,3,3,3,5,3,Statistics,Data Scientist
+79,78,3,3,4,5,4,2,2,2,4,English,Web Developer
+79,82,4,5,5,4,2,3,3,4,2,Business Studies,Data Analyst
+76,60,3,4,4,4,4,4,1,2,5,English,UI/UX Designer
+96,94,4,3,5,4,3,4,5,5,2,Mathematics,AI Engineer
+96,94,4,5,4,4,3,2,4,5,3,Statistics,ML Engineer
+89,90,4,3,5,4,3,3,4,5,3,Statistics,Data Scientist
+85,79,4,4,5,5,5,2,1,2,5,English,Web Developer
+81,86,3,3,5,3,3,4,4,4,3,Business Studies,Data Analyst
+90,74,4,3,5,3,3,4,2,4,2,Business Studies,Data Analyst
+72,89,3,4,5,4,3,3,3,4,2,Statistics,Data Analyst
+84,81,3,5,5,4,2,3,2,5,3,Statistics,Data Analyst
+62,55,3,5,3,3,4,3,3,2,4,Design,UI/UX Designer
+81,91,5,5,5,4,3,3,5,4,2,Statistics,ML Engineer
+92,88,5,3,5,4,4,2,5,5,2,Mathematics,Data Scientist
+93,94,5,5,4,4,4,4,5,5,3,Mathematics,Data Scientist
+96,87,5,5,5,4,4,2,3,5,2,Mathematics,Data Scientist
+90,89,4,4,4,5,3,2,5,5,3,Computer Science,AI Engineer
+90,91,5,4,5,5,3,2,2,4,4,Mathematics,Backend Developer
+83,97,4,5,4,5,3,3,5,5,2,Statistics,Data Scientist
+86,84,5,4,5,5,2,2,3,4,2,Mathematics,Backend Developer
+91,87,5,3,5,4,5,3,5,4,3,Computer Science,AI Engineer
+93,100,4,4,5,5,3,2,5,5,2,Computer Science,AI Engineer
+86,88,3,3,5,5,2,4,3,4,1,Business Studies,Data Analyst
+85,90,5,3,4,5,2,3,2,3,4,Computer Science,Backend Developer
+85,61,3,3,4,3,3,3,2,4,4,Computer Science,Web Developer
+75,84,5,3,5,4,3,2,2,3,3,Mathematics,Backend Developer
+81,66,4,4,4,4,4,4,3,3,4,English,Web Developer
+90,97,5,3,5,5,5,4,5,4,3,Computer Science,AI Engineer
+94,97,4,4,5,5,5,3,5,4,4,Mathematics,AI Engineer
+78,59,3,4,3,3,5,2,2,3,3,English,UI/UX Designer
+75,73,3,4,3,5,4,3,2,2,4,Computer Science,Web Developer
+91,97,4,4,5,5,3,3,4,4,2,Statistics,ML Engineer
+85,98,4,5,4,5,5,3,5,5,3,Mathematics,AI Engineer
+70,67,3,3,3,5,5,3,1,1,3,Design,UI/UX Designer
+82,59,1,3,4,3,4,2,3,2,5,English,UI/UX Designer
+83,84,4,3,4,5,4,3,5,5,2,Computer Science,AI Engineer
+91,94,4,3,5,3,2,3,3,5,2,Statistics,Data Analyst
+76,77,3,3,5,3,4,2,2,5,3,Statistics,Data Analyst
+97,87,4,5,5,5,4,3,5,4,2,Mathematics,AI Engineer
+92,94,4,4,4,5,4,4,5,5,4,Computer Science,AI Engineer
+90,70,4,4,5,3,4,2,3,4,5,English,Web Developer
+95,97,4,4,5,4,3,3,5,5,1,Statistics,Data Scientist
+92,96,5,4,5,5,3,2,3,5,1,Statistics,Data Scientist
+95,84,5,4,5,5,4,4,5,5,1,Statistics,Data Scientist
+81,66,2,4,4,5,4,4,1,1,4,English,UI/UX Designer
+89,82,4,3,5,4,3,4,2,3,2,Computer Science,Backend Developer
+86,72,1,5,3,5,4,2,2,3,4,English,UI/UX Designer
+96,95,5,4,4,4,3,4,4,5,3,Statistics,Data Scientist
+85,85,5,5,5,5,3,4,5,4,3,Mathematics,AI Engineer
+81,84,5,3,4,3,3,3,3,2,5,Computer Science,Web Developer
+75,76,5,3,4,4,3,2,3,3,5,Computer Science,Web Developer
+86,88,5,3,4,5,3,4,5,5,1,Mathematics,Data Scientist
+97,85,4,5,4,5,3,4,3,5,3,Statistics,Data Scientist
+64,65,1,4,4,3,5,2,2,3,5,Design,UI/UX Designer
+86,83,5,5,4,4,5,4,2,4,5,English,Web Developer
+65,85,3,3,5,4,3,3,2,2,4,English,Web Developer
+67,56,1,3,4,3,4,3,1,3,5,Design,UI/UX Designer
+79,94,3,5,5,3,3,4,2,5,3,Statistics,Data Analyst
+67,74,3,4,5,3,3,3,3,3,5,Computer Science,Web Developer
+71,62,4,4,3,4,4,4,1,2,4,Computer Science,Web Developer
+90,78,4,4,5,4,4,2,2,4,3,Statistics,Data Analyst
+66,72,3,5,5,3,5,2,3,4,5,English,Web Developer
+85,73,5,3,4,4,3,3,4,3,2,Mathematics,Backend Developer
+96,89,5,4,5,4,5,3,5,4,3,Mathematics,AI Engineer
+84,82,4,4,5,5,3,3,3,5,3,Statistics,Data Scientist
+85,97,5,5,4,5,4,4,5,4,3,Statistics,ML Engineer
+85,91,3,4,5,3,2,4,3,5,3,Business Studies,Data Analyst
+90,91,4,4,5,4,4,3,2,3,4,Mathematics,Backend Developer
+92,83,4,5,5,4,3,3,4,5,2,Statistics,Data Analyst
+86,85,3,3,5,4,4,2,2,5,2,Statistics,Data Analyst
+86,80,5,4,4,3,5,2,2,4,4,English,Web Developer
+77,77,4,4,4,5,3,4,2,4,1,Statistics,Data Analyst
+83,70,5,3,4,5,4,3,1,3,5,English,Web Developer
+89,85,4,3,5,5,2,2,3,2,3,Mathematics,Backend Developer
+75,78,3,5,3,3,4,4,2,1,4,English,UI/UX Designer
+67,59,3,5,3,4,4,3,3,1,3,English,UI/UX Designer
+92,96,5,4,5,4,4,4,3,5,3,Statistics,Data Scientist
+94,92,4,5,5,4,3,2,5,5,3,Computer Science,AI Engineer
+89,90,3,3,5,5,2,4,4,4,3,Business Studies,Data Analyst
+67,57,3,5,3,4,4,4,3,3,4,English,UI/UX Designer
+89,89,3,5,4,5,3,3,4,5,2,Statistics,Data Analyst
+91,85,4,3,4,5,5,2,5,4,2,Computer Science,AI Engineer
+82,64,1,4,4,3,4,2,3,1,3,English,UI/UX Designer
+76,72,3,4,4,3,4,2,2,1,4,Design,UI/UX Designer
+87,78,4,4,5,4,4,4,2,5,1,Statistics,Data Analyst
+67,71,3,4,3,5,4,2,1,3,5,English,Web Developer
+70,73,3,3,3,5,5,2,2,2,5,Design,UI/UX Designer
+79,70,2,3,3,5,4,4,1,2,4,English,UI/UX Designer
+83,88,4,4,5,4,3,4,4,5,1,Statistics,Data Scientist
+88,96,5,3,5,5,4,2,5,4,3,Computer Science,ML Engineer
+97,91,4,4,5,4,4,3,5,5,3,Statistics,ML Engineer
+82,61,5,4,5,4,5,2,1,4,4,English,Web Developer
+92,84,3,5,5,5,3,4,4,4,2,Business Studies,Data Analyst
+90,83,4,3,4,4,4,4,3,5,2,Mathematics,Data Scientist
+86,89,4,4,4,4,3,2,2,4,4,Computer Science,Backend Developer
+70,69,2,5,3,3,4,4,2,1,4,Design,UI/UX Designer
+88,75,3,3,3,4,5,3,1,3,5,Computer Science,Web Developer
+87,79,4,4,4,5,2,2,4,5,2,Statistics,Data Analyst
+87,78,4,3,5,5,4,3,3,2,5,Computer Science,Web Developer
+95,87,4,3,5,4,4,2,4,4,2,Statistics,ML Engineer
+80,90,4,5,5,4,4,4,5,5,3,Statistics,Data Scientist
+83,85,5,3,5,5,4,2,2,4,2,Mathematics,Backend Developer
+73,80,4,4,4,4,4,3,3,5,2,Business Studies,Data Analyst
+88,72,5,4,5,4,2,3,3,2,3,Mathematics,Backend Developer
+73,77,4,4,5,5,4,4,1,4,4,English,Web Developer
+88,88,5,3,5,5,3,2,5,5,3,Mathematics,AI Engineer
+80,72,5,4,4,5,3,3,3,4,2,Computer Science,Backend Developer
+90,85,4,5,4,5,2,4,2,5,3,Statistics,Data Analyst
+87,93,4,5,4,5,4,3,4,4,2,Statistics,ML Engineer
+87,86,4,4,4,5,4,2,4,4,2,Business Studies,Data Analyst
+86,83,4,3,5,4,3,3,3,2,3,Mathematics,Backend Developer
+75,68,4,3,3,3,3,4,3,2,5,English,Web Developer
+66,66,3,3,3,3,3,3,2,2,5,English,Web Developer
+75,88,5,4,4,5,4,4,2,2,2,Mathematics,Backend Developer
+84,91,5,4,4,5,5,4,5,5,2,Computer Science,AI Engineer
+85,77,3,3,5,5,3,4,2,5,2,Business Studies,Data Analyst
+77,92,3,5,5,4,2,2,3,4,1,Business Studies,Data Analyst
+72,72,2,4,3,5,4,2,2,1,3,English,UI/UX Designer
+80,76,4,5,5,5,2,2,3,4,2,Business Studies,Data Analyst
+95,98,5,5,5,5,3,3,5,5,2,Statistics,ML Engineer
+91,87,3,3,5,3,3,2,4,4,3,Business Studies,Data Analyst
+90,86,3,5,4,5,3,3,2,5,3,Statistics,Data Analyst
+83,98,4,4,5,5,3,3,5,5,3,Computer Science,AI Engineer
+82,85,5,3,5,5,4,3,5,4,4,Mathematics,AI Engineer
+68,61,5,3,4,4,5,4,1,3,5,Computer Science,Web Developer
+82,80,4,3,4,5,3,4,3,3,2,Computer Science,Backend Developer
+84,100,5,4,4,5,3,4,4,5,3,Computer Science,ML Engineer
+81,62,2,5,3,4,5,2,1,2,5,English,UI/UX Designer
+73,65,5,4,4,4,3,2,2,4,5,Computer Science,Web Developer
+90,91,5,3,4,5,4,4,4,5,3,Mathematics,Data Scientist
+93,97,4,4,4,5,5,3,5,4,4,Mathematics,AI Engineer
+83,87,4,5,4,4,4,4,5,5,2,Statistics,ML Engineer
+90,89,5,3,4,5,4,3,4,4,3,Statistics,ML Engineer
+91,93,3,4,5,3,2,3,3,5,2,Statistics,Data Analyst
+95,84,5,4,4,4,4,4,2,2,4,Computer Science,Backend Developer
+86,100,4,5,5,4,4,2,4,5,3,Statistics,ML Engineer
+94,93,4,5,4,5,4,2,3,5,1,Statistics,Data Scientist
+80,92,5,4,5,4,2,3,2,3,3,Mathematics,Backend Developer
+88,71,2,5,4,5,5,3,1,3,4,English,UI/UX Designer
+84,87,5,5,4,5,4,4,5,5,3,Mathematics,Data Scientist
+65,67,1,5,3,3,4,4,1,1,4,Design,UI/UX Designer
+70,75,1,4,3,4,5,2,2,2,5,Design,UI/UX Designer
+92,74,3,4,5,5,4,3,2,4,2,Business Studies,Data Analyst
+95,75,5,4,5,4,2,4,3,4,3,Computer Science,Backend Developer
+84,91,4,5,5,4,5,3,5,5,3,Mathematics,AI Engineer
+86,96,4,3,5,4,4,3,5,5,3,Statistics,ML Engineer
+90,71,5,3,4,5,4,2,1,4,5,English,Web Developer
+78,80,3,3,5,5,3,4,3,5,1,Business Studies,Data Analyst
+87,100,5,4,4,4,3,4,4,5,3,Statistics,Data Scientist
+90,83,4,3,5,5,4,2,4,4,2,Computer Science,Backend Developer
+86,84,5,3,3,5,5,4,1,4,5,Computer Science,Web Developer
+87,83,5,4,5,4,3,2,5,5,1,Mathematics,Data Scientist
+73,63,4,3,3,4,4,4,2,3,5,English,Web Developer
+82,93,5,4,4,4,5,4,5,4,4,Mathematics,AI Engineer
+84,85,4,4,4,4,3,3,5,5,4,Mathematics,AI Engineer
+75,87,4,4,5,3,3,3,4,4,2,Statistics,Data Analyst
+82,84,5,3,5,4,4,3,5,4,2,Computer Science,ML Engineer
+83,77,5,3,4,5,2,2,4,4,4,Computer Science,Backend Developer
+87,80,3,5,5,3,2,2,2,4,1,Statistics,Data Analyst
+88,74,4,3,4,5,3,4,3,3,4,Mathematics,Backend Developer
+82,89,5,4,5,4,3,3,5,4,3,Computer Science,AI Engineer
+87,73,3,3,4,5,3,3,2,3,4,Computer Science,Web Developer
+95,83,5,4,4,4,4,3,5,5,3,Statistics,ML Engineer
+74,62,3,3,3,4,4,2,1,2,5,English,UI/UX Designer
+88,97,4,3,5,5,3,2,4,4,2,Computer Science,ML Engineer
+81,85,5,3,4,4,4,3,4,5,2,Computer Science,ML Engineer
+83,82,4,5,4,5,4,3,3,5,2,Statistics,Data Scientist
+93,95,5,3,5,4,4,2,5,5,4,Computer Science,AI Engineer
+82,99,4,5,5,4,3,4,5,4,2,Computer Science,ML Engineer
+95,88,4,4,5,4,4,2,5,4,3,Mathematics,AI Engineer
+80,92,5,4,4,5,3,3,4,5,1,Mathematics,Data Scientist
+72,87,4,3,4,4,4,2,2,4,2,Mathematics,Backend Developer
+86,82,5,4,4,5,3,3,3,5,2,Statistics,Data Scientist
+83,85,4,3,5,3,4,3,3,4,3,Business Studies,Data Analyst
+87,95,4,5,4,4,3,3,4,4,2,Statistics,ML Engineer
+88,98,4,4,4,5,4,2,5,5,4,Computer Science,AI Engineer
+72,84,4,5,4,5,3,4,1,3,5,English,Web Developer
+92,83,3,4,4,5,2,2,2,5,2,Statistics,Data Analyst
+87,75,4,3,5,5,3,2,4,4,3,Mathematics,Backend Developer
+96,99,4,5,5,5,4,2,3,5,2,Mathematics,Data Scientist
+96,96,5,4,5,4,3,3,5,4,2,Statistics,ML Engineer
+91,94,4,3,5,5,3,2,5,4,4,Mathematics,AI Engineer
+87,88,5,4,4,4,4,4,4,4,3,Computer Science,ML Engineer
+83,100,4,4,5,5,4,3,5,5,3,Mathematics,Data Scientist
+66,74,5,4,5,5,4,3,1,4,5,Computer Science,Web Developer
+90,90,3,5,4,4,4,2,4,5,2,Business Studies,Data Analyst
+84,90,4,5,4,4,5,4,5,4,3,Mathematics,AI Engineer
+97,98,5,4,4,4,4,3,5,5,4,Mathematics,AI Engineer
+91,84,5,3,4,5,3,2,5,5,2,Statistics,ML Engineer
+82,90,4,5,5,4,4,4,4,4,2,Computer Science,ML Engineer
+81,89,4,4,4,5,3,3,5,5,1,Statistics,Data Scientist
+93,97,5,3,5,4,4,4,5,5,3,Computer Science,ML Engineer
+80,72,2,5,3,5,5,3,3,1,3,English,UI/UX Designer
+89,95,4,4,4,4,4,2,5,5,4,Computer Science,AI Engineer
+81,74,4,3,4,4,2,4,3,4,1,Statistics,Data Analyst
+79,81,4,3,4,3,2,4,3,4,1,Statistics,Data Analyst
+95,86,5,3,5,4,4,2,4,3,4,Computer Science,Backend Developer
+79,70,4,4,4,3,3,2,3,4,5,Computer Science,Web Developer
+92,78,3,3,5,3,3,4,4,5,2,Statistics,Data Analyst
+87,72,3,4,3,4,5,4,2,1,4,Design,UI/UX Designer
+89,88,5,5,4,4,3,4,5,5,3,Statistics,Data Scientist
+76,75,5,4,4,3,5,4,1,4,4,Computer Science,Web Developer
+85,82,5,4,4,4,4,3,5,4,3,Computer Science,ML Engineer
+71,60,1,3,4,5,5,2,2,1,4,Design,UI/UX Designer
+83,97,4,5,4,5,3,4,5,5,3,Statistics,ML Engineer
+89,90,5,5,4,4,5,4,5,5,3,Computer Science,AI Engineer
+69,65,3,3,5,4,3,3,2,3,4,Computer Science,Web Developer
+80,77,3,5,3,4,4,3,3,3,5,English,Web Developer
+87,98,4,4,5,5,4,4,4,5,2,Statistics,ML Engineer
+75,61,3,5,3,3,4,3,3,4,4,English,Web Developer
+92,85,4,4,4,4,3,4,3,4,2,Mathematics,Backend Developer
+92,90,4,5,4,4,3,3,5,4,2,Computer Science,ML Engineer
+81,89,4,3,5,5,3,4,5,5,1,Statistics,Data Scientist
+96,86,4,4,5,5,3,2,5,4,4,Mathematics,AI Engineer
+80,76,5,4,3,5,4,3,2,2,5,Computer Science,Web Developer
+78,87,5,3,5,5,2,3,4,2,4,Mathematics,Backend Developer
+88,100,5,5,4,4,4,4,5,4,2,Mathematics,AI Engineer
+90,77,5,4,4,4,2,2,3,3,4,Mathematics,Backend Developer
+84,100,4,5,4,5,4,4,5,4,2,Computer Science,AI Engineer
+79,74,4,3,5,3,4,4,3,5,1,Business Studies,Data Analyst
+91,100,5,4,5,4,3,3,5,5,1,Mathematics,Data Scientist
+61,70,2,3,4,3,4,3,3,3,3,Design,UI/UX Designer
+87,74,4,3,4,3,4,4,3,5,3,Statistics,Data Analyst
+90,93,4,4,4,3,2,3,2,4,3,Business Studies,Data Analyst
+89,88,5,5,4,4,4,3,3,5,1,Mathematics,Data Scientist
+62,71,2,5,4,3,4,2,2,2,5,English,UI/UX Designer
+76,83,3,4,4,5,4,2,3,4,3,Statistics,Data Analyst
+84,93,4,4,5,5,5,2,5,4,2,Mathematics,AI Engineer
+64,77,1,4,4,5,5,2,3,3,4,Design,UI/UX Designer
+77,75,4,3,5,4,3,3,3,2,2,Computer Science,Backend Developer
+67,67,5,3,4,4,5,4,2,4,4,English,Web Developer
+88,94,4,5,5,5,5,3,5,5,2,Computer Science,AI Engineer
+90,89,5,5,4,5,4,3,5,5,3,Computer Science,ML Engineer
+96,100,5,3,4,4,3,3,5,4,4,Computer Science,AI Engineer
+63,64,2,3,4,3,4,4,1,2,5,English,UI/UX Designer
+80,76,4,5,4,5,5,2,1,3,4,English,Web Developer
+83,81,4,4,4,4,2,2,4,2,2,Mathematics,Backend Developer
+60,65,2,3,4,4,4,2,2,1,4,Design,UI/UX Designer
+91,98,5,3,5,4,4,4,4,5,3,Computer Science,ML Engineer
+93,82,4,3,5,4,4,3,2,2,2,Mathematics,Backend Developer
+74,83,3,3,4,3,4,2,4,5,1,Statistics,Data Analyst
+83,76,1,3,3,5,5,4,1,2,4,English,UI/UX Designer
+82,83,4,3,4,4,4,4,2,2,4,Computer Science,Backend Developer
+81,87,5,4,4,5,3,3,4,5,1,Mathematics,Data Scientist
+75,73,3,4,3,3,4,2,1,1,4,English,UI/UX Designer
+95,94,5,5,5,5,4,3,5,4,4,Computer Science,AI Engineer
+87,83,4,4,5,5,3,4,4,4,2,Statistics,ML Engineer
+88,87,5,3,4,4,3,3,5,4,4,Computer Science,AI Engineer
+92,98,5,5,5,5,4,2,5,5,2,Statistics,Data Scientist
+94,96,4,4,4,4,5,4,5,4,3,Computer Science,AI Engineer
+89,93,4,5,4,5,3,4,5,5,2,Mathematics,AI Engineer
+85,88,4,3,5,5,3,2,5,4,3,Mathematics,AI Engineer
+86,67,5,5,5,3,4,4,3,4,4,English,Web Developer
+89,82,5,5,4,5,4,3,2,4,5,English,Web Developer
+69,51,3,5,3,4,5,3,2,3,3,Design,UI/UX Designer
+69,80,4,4,3,3,3,3,2,2,4,English,Web Developer
+89,86,4,4,5,4,3,2,4,5,2,Mathematics,Data Scientist
+93,88,5,4,5,5,4,4,4,5,3,Computer Science,ML Engineer
+72,80,5,3,5,5,4,3,3,2,4,Computer Science,Backend Developer
+83,88,4,4,4,5,2,3,4,4,3,Statistics,Data Analyst
+83,92,4,3,5,5,4,3,3,5,1,Mathematics,Data Scientist
+88,93,4,4,5,5,4,3,5,5,1,Statistics,Data Scientist
+87,88,4,4,4,5,4,2,3,3,4,Mathematics,Backend Developer
+88,80,3,5,4,3,4,4,4,4,2,Business Studies,Data Analyst
+84,85,3,5,4,5,4,2,4,4,2,Statistics,Data Analyst
+83,93,4,5,4,4,2,2,2,5,1,Statistics,Data Analyst
+81,93,5,5,5,5,4,2,5,5,2,Statistics,ML Engineer
+68,52,2,3,3,4,5,4,1,1,3,English,UI/UX Designer
+74,90,3,4,5,4,4,3,3,4,3,Business Studies,Data Analyst
+84,82,5,3,4,5,3,3,3,5,3,Mathematics,Data Scientist
+84,80,4,5,5,3,3,4,4,5,2,Business Studies,Data Analyst
+90,94,4,3,5,5,3,3,5,5,2,Mathematics,AI Engineer
+90,83,4,3,4,4,4,2,4,5,3,Statistics,Data Scientist
+68,77,2,3,4,4,5,2,2,2,4,English,UI/UX Designer
+77,83,3,3,3,5,5,4,1,4,5,English,Web Developer
+93,84,4,4,5,4,4,2,5,5,2,Statistics,ML Engineer
+97,90,4,3,4,5,4,3,5,4,2,Statistics,ML Engineer
+72,81,4,3,5,5,2,4,3,3,2,Computer Science,Backend Developer
+83,56,1,4,3,5,4,3,2,3,4,Design,UI/UX Designer
+92,97,4,4,5,4,4,2,3,5,2,Mathematics,Data Scientist
+82,93,4,3,5,4,4,2,4,4,3,Statistics,ML Engineer
+85,70,5,3,5,5,3,2,4,3,2,Computer Science,Backend Developer
+72,90,3,4,5,4,4,2,4,5,2,Business Studies,Data Analyst
+95,82,5,4,5,4,4,3,4,3,2,Computer Science,Backend Developer
+81,67,2,3,4,5,4,3,2,2,4,Design,UI/UX Designer
+80,99,4,3,4,4,4,4,5,5,2,Statistics,Data Scientist
+67,61,4,3,4,3,4,2,2,4,5,English,Web Developer
+83,86,4,4,4,5,2,4,4,4,1,Business Studies,Data Analyst
+90,98,4,4,4,5,4,4,5,5,1,Statistics,Data Scientist
+85,86,5,4,4,4,4,3,4,5,3,Statistics,ML Engineer
+93,91,4,5,4,4,3,2,5,4,2,Computer Science,AI Engineer
+79,82,5,4,4,5,4,4,3,2,5,Computer Science,Web Developer
+90,87,4,5,5,5,3,3,3,5,3,Statistics,Data Scientist
+74,79,5,4,5,4,3,4,4,4,4,Mathematics,Backend Developer
+96,100,4,3,5,4,3,2,3,5,1,Mathematics,Data Scientist
+94,92,5,5,4,5,4,3,3,5,2,Statistics,Data Scientist
+82,91,5,4,4,4,3,2,2,4,2,Mathematics,Backend Developer
+87,87,4,3,4,5,3,4,5,4,2,Mathematics,AI Engineer
+84,86,5,3,4,4,3,3,2,3,2,Mathematics,Backend Developer
+93,86,5,4,5,4,3,3,3,5,1,Statistics,Data Scientist
+87,87,4,3,4,4,2,4,2,3,2,Mathematics,Backend Developer
+82,98,5,3,5,4,4,3,4,5,3,Computer Science,ML Engineer
+81,95,5,5,4,5,4,4,5,4,2,Statistics,ML Engineer
+84,88,4,3,4,5,4,3,5,4,3,Mathematics,AI Engineer
+90,74,4,3,5,5,2,4,2,5,2,Statistics,Data Analyst
+88,89,5,3,5,5,3,4,4,5,3,Computer Science,ML Engineer
+74,91,4,5,5,4,3,2,4,4,2,Business Studies,Data Analyst
+84,86,5,5,4,4,3,3,5,5,4,Mathematics,AI Engineer
+92,87,5,4,4,5,3,4,5,4,4,Computer Science,AI Engineer
+82,63,1,3,3,3,5,3,1,3,5,Design,UI/UX Designer
+81,90,4,5,4,4,3,4,5,4,3,Statistics,ML Engineer
+93,98,4,3,4,5,3,2,5,4,3,Statistics,ML Engineer
+95,94,5,5,5,4,4,4,5,5,1,Mathematics,Data Scientist
+89,96,4,5,4,4,3,4,5,5,2,Statistics,Data Scientist
+74,80,4,5,5,4,2,2,3,4,3,Statistics,Data Analyst
+72,56,2,4,4,5,4,3,2,3,3,Design,UI/UX Designer
+93,82,4,3,5,4,3,4,3,5,2,Statistics,Data Scientist
+84,85,4,4,5,5,3,3,5,5,3,Mathematics,AI Engineer
+92,88,4,4,5,3,3,2,2,4,3,Statistics,Data Analyst
+62,75,3,4,3,5,4,4,2,2,5,English,UI/UX Designer
+84,96,4,4,4,5,3,3,5,5,4,Mathematics,AI Engineer
+74,90,5,4,5,4,2,2,4,3,4,Mathematics,Backend Developer
+82,61,3,4,4,4,5,2,1,4,4,Computer Science,Web Developer
+81,87,5,5,4,4,4,2,4,5,1,Mathematics,Data Scientist
+98,98,4,5,4,5,5,2,5,5,3,Mathematics,AI Engineer
+96,83,5,3,5,5,4,3,3,5,1,Mathematics,Data Scientist
+85,88,5,3,4,4,4,3,5,5,2,Mathematics,AI Engineer
+88,82,4,5,5,4,4,3,2,5,2,Business Studies,Data Analyst
+77,50,3,4,3,4,5,4,2,2,3,Design,UI/UX Designer
+93,100,5,5,5,4,4,3,5,5,3,Statistics,Data Scientist
+81,83,5,4,5,5,3,2,5,4,3,Statistics,ML Engineer
+77,74,4,5,4,4,4,2,4,5,1,Business Studies,Data Analyst
+77,60,4,4,4,3,3,3,1,2,5,English,Web Developer
+83,70,4,3,5,5,4,3,1,3,4,English,Web Developer
+89,88,5,4,5,5,3,3,2,3,4,Mathematics,Backend Developer
+88,80,4,4,5,4,4,3,3,2,4,Mathematics,Backend Developer
+75,80,4,4,4,3,3,4,2,4,1,Business Studies,Data Analyst
+95,82,4,5,5,4,3,4,5,5,2,Statistics,ML Engineer
+87,100,4,4,5,5,3,2,5,5,3,Mathematics,Data Scientist
+88,100,5,5,5,5,3,2,5,4,3,Mathematics,AI Engineer
+97,89,4,5,5,4,3,3,5,5,3,Computer Science,ML Engineer
+77,89,4,3,5,5,2,3,3,3,4,Mathematics,Backend Developer
+89,87,4,4,4,4,3,2,4,5,2,Statistics,ML Engineer
+88,81,3,5,5,5,2,4,4,5,3,Business Studies,Data Analyst
+93,85,5,3,5,5,4,3,3,5,1,Mathematics,Data Scientist
+90,98,5,3,5,5,3,2,5,5,4,Mathematics,AI Engineer
+86,86,4,4,5,3,3,3,4,4,3,Statistics,Data Analyst
+76,90,3,3,4,5,3,3,3,5,3,Business Studies,Data Analyst
+65,66,1,4,3,3,4,2,3,1,3,English,UI/UX Designer
+83,90,3,5,5,3,3,2,3,5,1,Statistics,Data Analyst
+84,83,4,5,5,5,4,4,4,5,1,Mathematics,Data Scientist
+81,88,5,3,4,4,4,3,5,5,3,Mathematics,Data Scientist
+95,92,4,3,5,5,3,4,4,3,3,Computer Science,Backend Developer
+82,93,5,5,5,4,4,4,5,5,3,Mathematics,AI Engineer
+88,93,4,3,5,3,4,4,2,4,1,Business Studies,Data Analyst
+87,60,3,5,5,3,5,3,3,2,4,English,Web Developer
+77,81,5,5,4,5,5,3,2,2,5,Computer Science,Web Developer
+80,88,4,5,5,4,4,2,4,5,2,Mathematics,Data Scientist
+87,93,3,5,4,4,2,2,2,5,1,Statistics,Data Analyst
+81,68,3,4,3,3,4,3,2,2,4,Computer Science,Web Developer
+86,90,4,5,4,4,4,3,4,5,2,Statistics,ML Engineer
+86,87,5,3,4,5,2,2,3,2,3,Computer Science,Backend Developer
+75,72,5,4,4,5,3,3,1,4,4,English,Web Developer
+89,98,5,5,5,5,3,4,4,5,3,Computer Science,ML Engineer
+85,87,5,4,4,4,4,4,5,5,2,Computer Science,ML Engineer
+90,84,4,4,4,5,4,3,4,5,3,Mathematics,Data Scientist
+86,85,4,3,5,4,4,2,5,5,2,Statistics,ML Engineer
+97,93,5,4,5,5,4,2,5,5,2,Statistics,ML Engineer
+94,84,5,4,4,5,5,4,5,5,3,Mathematics,AI Engineer
+80,91,4,5,4,5,4,4,3,5,2,Mathematics,Data Scientist
+94,84,5,4,4,5,4,3,5,4,3,Computer Science,AI Engineer
+69,52,2,5,3,3,5,3,1,3,5,English,UI/UX Designer
+76,63,3,3,3,5,5,2,3,2,3,English,UI/UX Designer
+88,81,4,4,5,5,4,3,4,4,2,Computer Science,Backend Developer
+67,58,3,3,4,3,5,4,3,3,5,Design,UI/UX Designer
+81,85,4,4,5,5,4,2,2,3,5,English,Web Developer
+74,74,3,5,5,5,2,2,4,5,3,Business Studies,Data Analyst
+93,74,5,4,4,5,3,2,4,3,4,Computer Science,Backend Developer
+83,87,4,4,5,5,4,4,3,5,1,Statistics,Data Scientist
+85,86,5,3,4,4,4,4,4,3,2,Mathematics,Backend Developer
+85,82,4,3,4,4,3,3,3,4,3,Computer Science,Backend Developer
+91,96,4,5,4,5,4,3,5,4,2,Computer Science,ML Engineer
+65,56,1,3,4,3,4,4,1,2,5,Design,UI/UX Designer
+72,85,4,3,4,4,4,3,4,4,2,Mathematics,Backend Developer
+87,90,5,5,5,5,4,3,4,5,1,Mathematics,Data Scientist
+77,64,2,3,4,3,5,2,3,1,5,Design,UI/UX Designer
+82,96,4,3,5,4,4,2,5,5,3,Mathematics,AI Engineer
+94,85,5,3,4,5,3,4,3,5,3,Mathematics,Data Scientist
+86,91,5,5,4,5,4,4,4,5,3,Statistics,Data Scientist
+85,84,5,3,4,4,5,2,5,5,2,Computer Science,AI Engineer
+85,64,5,3,4,5,5,2,1,3,5,Computer Science,Web Developer
+74,88,3,4,5,4,4,2,4,5,3,Statistics,Data Analyst
+89,100,4,4,5,4,3,4,4,5,3,Computer Science,ML Engineer
+85,84,5,4,4,5,3,2,2,4,2,Mathematics,Backend Developer
+91,90,4,3,5,4,4,4,2,4,2,Business Studies,Data Analyst
+88,50,3,3,4,5,5,3,3,1,5,Design,UI/UX Designer
+72,91,4,3,4,5,3,2,3,4,2,Mathematics,Backend Developer
+83,69,3,5,3,3,4,3,2,3,5,English,Web Developer
+91,84,5,4,4,4,5,4,5,5,2,Mathematics,AI Engineer
+93,97,4,5,5,5,5,2,5,5,4,Mathematics,AI Engineer
+88,87,4,4,5,4,3,3,3,5,1,Statistics,Data Scientist
+81,68,5,3,5,5,2,3,2,4,4,Computer Science,Backend Developer
+87,92,5,4,5,4,4,2,5,4,4,Mathematics,AI Engineer
+90,87,5,5,5,5,4,4,5,4,2,Statistics,ML Engineer
+70,56,2,4,3,4,5,4,1,3,5,English,UI/UX Designer
+93,86,5,4,4,5,4,2,5,5,3,Statistics,ML Engineer
+75,85,5,3,4,4,4,3,3,3,3,Mathematics,Backend Developer
+84,97,5,5,4,4,3,3,4,4,3,Computer Science,ML Engineer
+94,99,5,3,4,4,3,3,5,4,4,Mathematics,AI Engineer
+83,98,4,5,5,4,4,2,4,4,2,Statistics,ML Engineer
+84,87,5,4,5,5,3,3,4,5,1,Mathematics,Data Scientist
+79,78,4,4,4,3,4,3,4,4,2,Statistics,Data Analyst
+74,68,4,4,5,5,4,4,3,3,4,Mathematics,Backend Developer
+87,95,5,3,5,4,5,4,5,4,2,Mathematics,AI Engineer
+86,85,4,5,5,4,3,2,4,4,2,Statistics,ML Engineer
+77,63,4,4,4,4,4,2,3,2,4,Computer Science,Web Developer
+88,66,3,4,3,5,4,4,3,3,5,English,UI/UX Designer
+63,67,3,4,3,3,4,4,2,1,4,English,UI/UX Designer
+84,52,2,4,4,3,4,3,3,3,4,English,UI/UX Designer
+87,92,5,4,5,5,3,4,4,4,2,Statistics,ML Engineer
+95,88,5,5,5,5,4,3,5,4,2,Computer Science,ML Engineer
+86,83,5,4,4,4,5,2,3,2,4,English,Web Developer
+95,81,4,4,4,4,3,4,3,2,3,Computer Science,Backend Developer
+77,79,5,4,4,4,3,2,3,2,3,Computer Science,Backend Developer
+90,91,5,4,4,5,2,4,4,2,2,Mathematics,Backend Developer
+61,50,2,5,4,5,4,2,1,2,4,English,UI/UX Designer
+60,66,3,5,3,3,4,4,3,1,4,English,UI/UX Designer
+74,71,5,3,5,4,4,3,4,2,3,Computer Science,Backend Developer
+73,71,4,3,4,4,3,4,2,2,2,Mathematics,Backend Developer
+86,77,4,4,4,5,2,3,3,3,2,Computer Science,Backend Developer
+84,58,1,5,4,5,5,4,1,3,3,English,UI/UX Designer
+94,84,5,4,5,5,4,4,5,4,2,Mathematics,AI Engineer
+80,70,3,4,3,3,5,2,2,1,3,Design,UI/UX Designer
+88,93,4,4,5,4,2,2,2,4,2,Statistics,Data Analyst
+87,90,4,4,4,5,4,2,4,4,3,Statistics,ML Engineer
+90,86,5,4,4,5,2,2,3,2,2,Computer Science,Backend Developer
+87,84,5,4,5,5,3,2,5,5,4,Mathematics,AI Engineer
+96,86,5,3,4,5,4,4,3,5,3,Statistics,Data Scientist
+96,100,5,3,4,4,4,3,5,5,3,Mathematics,AI Engineer
+88,83,5,4,4,4,4,2,4,5,3,Computer Science,ML Engineer
+88,91,4,4,4,4,2,3,3,4,2,Mathematics,Backend Developer
+91,98,5,3,4,5,3,3,3,5,3,Statistics,Data Scientist
+81,52,3,5,3,4,5,4,1,2,3,Design,UI/UX Designer
+68,68,3,4,4,5,4,2,2,2,5,Computer Science,Web Developer
+89,72,3,3,3,3,4,3,2,4,4,Computer Science,Web Developer
+81,87,5,4,4,4,2,3,4,2,2,Mathematics,Backend Developer
+74,89,3,5,4,4,3,4,3,5,3,Business Studies,Data Analyst
+81,89,4,4,5,4,3,2,4,5,2,Statistics,ML Engineer
+76,74,2,4,4,3,5,2,3,1,4,Design,UI/UX Designer
+84,90,4,3,5,4,5,2,5,4,2,Mathematics,AI Engineer
+69,83,4,3,5,5,5,3,2,2,5,English,Web Developer
+82,83,5,3,5,5,3,2,4,5,2,Statistics,Data Scientist
+86,80,4,3,5,4,4,4,2,3,3,Computer Science,Backend Developer
+62,51,1,4,4,5,4,2,1,2,3,English,UI/UX Designer
+77,69,5,4,5,5,2,3,3,4,4,Computer Science,Backend Developer
+79,79,5,4,5,4,3,4,2,3,5,Computer Science,Web Developer
+95,100,5,4,4,5,3,3,5,4,4,Mathematics,AI Engineer
+91,99,5,5,4,5,4,3,5,4,2,Statistics,ML Engineer
+84,83,5,4,4,5,4,4,3,3,3,Computer Science,Backend Developer
+75,73,3,5,3,3,5,2,2,3,5,English,Web Developer
+74,81,5,3,4,4,5,2,2,2,4,Computer Science,Web Developer
+78,70,3,5,4,4,4,3,1,3,4,Design,UI/UX Designer
+91,91,4,3,5,5,3,2,4,4,2,Statistics,ML Engineer
+96,92,4,4,5,4,3,3,5,5,4,Mathematics,AI Engineer
+98,96,5,5,4,5,5,4,5,5,4,Mathematics,AI Engineer
+90,85,5,4,5,4,4,2,4,5,3,Statistics,ML Engineer
+91,100,4,3,5,4,5,4,5,5,3,Computer Science,AI Engineer
+80,89,3,3,5,5,4,3,3,4,1,Statistics,Data Analyst
+89,74,3,3,5,4,3,3,4,4,1,Business Studies,Data Analyst
+84,59,2,4,4,4,4,3,3,3,3,English,UI/UX Designer
+67,63,5,3,3,4,3,3,2,4,4,Computer Science,Web Developer
+82,99,4,4,5,4,4,4,3,5,1,Statistics,Data Scientist
+87,84,4,3,5,3,4,4,2,5,3,Statistics,Data Analyst
+60,58,1,5,3,4,5,3,2,1,3,Design,UI/UX Designer
+90,89,4,4,5,3,4,4,2,4,3,Business Studies,Data Analyst
+85,91,5,3,5,4,5,2,5,5,4,Mathematics,AI Engineer
+80,73,3,3,3,3,5,4,2,3,5,Computer Science,Web Developer
+90,74,3,3,5,5,3,4,1,4,4,Computer Science,Web Developer
+65,63,5,4,3,3,4,3,3,3,5,English,Web Developer
+78,75,3,5,4,5,2,3,2,4,1,Statistics,Data Analyst
+74,64,2,4,4,4,5,3,2,1,3,English,UI/UX Designer
+70,85,3,4,3,3,4,4,2,3,5,English,Web Developer
+92,98,5,5,4,5,4,4,4,4,2,Statistics,ML Engineer
+80,73,3,4,5,4,4,2,3,4,5,English,Web Developer
+81,64,4,5,4,3,5,4,3,2,4,English,Web Developer
+82,97,5,5,4,5,3,2,4,5,1,Statistics,Data Scientist
+91,86,4,3,5,4,3,4,4,2,3,Mathematics,Backend Developer
+77,74,3,5,4,5,3,4,4,4,1,Statistics,Data Analyst
+89,84,4,3,5,5,3,3,5,5,3,Statistics,Data Scientist
+94,98,4,4,5,5,4,3,5,4,3,Computer Science,ML Engineer
+95,100,4,4,4,5,3,4,5,4,4,Computer Science,AI Engineer
+85,93,4,4,4,4,3,4,5,5,1,Statistics,Data Scientist
+72,87,4,5,4,3,4,3,2,5,3,Business Studies,Data Analyst
+86,60,3,3,3,5,5,2,3,2,5,Design,UI/UX Designer
+67,71,3,5,3,3,5,4,2,3,5,Computer Science,Web Developer
+97,91,5,4,4,5,4,3,4,4,2,Statistics,ML Engineer
+82,90,3,3,4,5,4,3,3,4,1,Business Studies,Data Analyst
+74,79,5,3,3,5,5,3,2,2,5,English,Web Developer
+92,85,5,4,5,4,4,4,5,5,2,Statistics,Data Scientist
+79,73,3,4,4,3,3,4,2,2,5,English,Web Developer
+93,92,4,3,4,5,3,3,4,2,4,Mathematics,Backend Developer
+96,86,4,4,4,5,3,4,4,4,2,Statistics,ML Engineer
+85,97,5,5,5,4,4,2,5,5,3,Mathematics,AI Engineer
+80,91,5,5,5,5,3,2,5,5,2,Statistics,ML Engineer
+87,72,5,4,5,5,4,2,4,3,4,Mathematics,Backend Developer
+83,81,3,5,4,5,3,3,3,5,1,Statistics,Data Analyst
+83,88,5,5,4,4,4,3,5,4,3,Computer Science,AI Engineer
+91,91,5,5,4,5,5,4,5,5,4,Mathematics,AI Engineer
+94,99,5,3,5,5,3,2,5,4,3,Statistics,ML Engineer
+89,66,4,3,3,5,4,3,3,4,4,English,Web Developer
+89,84,4,4,5,5,3,4,2,4,2,Business Studies,Data Analyst
+80,86,4,5,5,4,4,2,4,4,3,Statistics,Data Analyst
+90,100,4,3,4,4,4,4,4,5,2,Statistics,ML Engineer
+87,72,4,5,3,5,5,4,3,3,5,English,Web Developer
+92,87,5,4,5,4,4,4,5,5,2,Computer Science,AI Engineer
+77,71,4,3,4,4,4,4,4,4,4,Computer Science,Backend Developer
+70,70,3,3,4,5,5,4,1,1,3,Design,UI/UX Designer
+90,78,3,3,5,3,4,3,4,4,3,Business Studies,Data Analyst
+87,97,4,4,5,5,5,3,5,4,4,Mathematics,AI Engineer
+83,61,5,3,3,5,3,4,2,3,4,English,Web Developer
+71,50,3,3,3,4,5,2,3,3,4,Design,UI/UX Designer
+92,94,5,3,4,4,3,3,5,5,2,Computer Science,ML Engineer
+81,60,2,4,4,3,4,4,3,3,4,Design,UI/UX Designer
+82,86,5,3,4,5,3,2,5,4,3,Statistics,ML Engineer
+93,94,4,4,5,5,4,4,4,5,2,Computer Science,ML Engineer
+82,86,5,5,4,5,4,4,5,4,2,Computer Science,ML Engineer
+97,93,5,3,5,4,4,2,4,5,1,Statistics,Data Scientist
+78,85,5,4,5,4,4,3,4,2,2,Computer Science,Backend Developer
+82,80,3,5,5,3,3,4,3,4,4,Computer Science,Web Developer
+72,86,3,4,4,3,3,2,4,5,1,Business Studies,Data Analyst
+82,92,5,4,5,5,3,4,5,5,3,Computer Science,ML Engineer
+86,87,5,3,5,4,4,2,2,2,4,Computer Science,Backend Developer
+83,100,5,4,5,4,4,2,5,4,3,Statistics,ML Engineer
+78,77,3,3,4,3,3,2,3,3,5,English,Web Developer
+86,94,4,3,4,3,4,4,4,4,2,Business Studies,Data Analyst
+97,88,5,3,5,4,3,4,3,5,1,Mathematics,Data Scientist
+66,64,3,4,3,5,4,4,1,3,4,Design,UI/UX Designer
+92,89,5,3,5,5,4,3,5,4,4,Computer Science,AI Engineer
+75,76,4,3,5,4,2,2,4,2,4,Computer Science,Backend Developer
+88,51,1,4,3,3,5,3,3,2,5,English,UI/UX Designer
+71,54,3,3,4,5,4,3,3,2,4,Design,UI/UX Designer
+83,83,4,4,4,5,3,3,5,5,1,Statistics,Data Scientist
+82,98,5,3,4,5,4,2,5,5,3,Computer Science,ML Engineer
+83,100,5,4,4,4,4,3,5,4,3,Mathematics,AI Engineer
+82,90,4,5,5,3,3,4,3,5,3,Statistics,Data Analyst
+93,70,5,3,5,4,2,3,3,3,4,Computer Science,Backend Developer
+84,70,3,3,5,3,4,3,1,3,4,English,Web Developer
+82,93,5,4,4,4,4,4,4,4,2,Statistics,ML Engineer
+89,75,5,3,3,5,5,2,1,3,4,Computer Science,Web Developer
+64,69,2,3,3,5,5,3,3,3,3,English,UI/UX Designer
+82,95,4,5,4,5,4,4,3,5,2,Mathematics,Data Scientist
+79,72,1,5,3,5,4,4,3,2,4,English,UI/UX Designer
+91,73,4,3,4,5,4,4,2,2,2,Mathematics,Backend Developer
+97,87,4,5,4,4,4,4,5,5,2,Computer Science,AI Engineer
