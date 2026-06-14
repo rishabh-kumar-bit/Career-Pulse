@@ -60,5 +60,5 @@ An AI-based Career Recommendation System that helps students identify suitable c
 
 \## Author
 
-Ayush Kumar
+Rishabh Kumar
 
